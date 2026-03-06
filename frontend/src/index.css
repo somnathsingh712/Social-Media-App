@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+@import "tailwindcss";
+
+/* Define theme */
+@theme {
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Apply globally */
+body {
+  font-family: var(--font-sans);
+}
